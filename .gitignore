@@ -1,0 +1,27 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+agent/.env
+frontend/.env.local
+
+# Python
+venv/
+agent/venv/
+__pycache__/
+*.py[cod]
+
+# Generated reports
+agent/output/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Build and system files
+dist/
+build/
+.DS_Store
+Thumbs.db

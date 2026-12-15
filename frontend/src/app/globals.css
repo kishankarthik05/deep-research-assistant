@@ -1,0 +1,125 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f1ff;
+  color: #1b1340;
+}
+
+.layout { display: flex; height: 100vh; }
+
+.chat-panel {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background: white;
+  border-right: 1px solid #ddd6f5;
+}
+
+.chat-panel h1 {
+  font-size: 22px;
+  margin: 4px 0 12px;
+  color: #2d1f66;
+}
+
+.chat { flex: 1; min-height: 0; }
+
+.workspace {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.box {
+  background: white;
+  border: 1px solid #ddd6f5;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.box h2 {
+  font-size: 18px;
+  margin: 0 0 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.box h2 span {
+  background: #ffc94d;
+  border-radius: 10px;
+  padding: 2px 10px;
+  font-size: 14px;
+}
+
+.empty { color: #8a84a3; margin: 0; }
+.todo { margin: 6px 0; }
+.todo.completed { color: #2f8a5a; text-decoration: line-through; }
+.todo.in_progress { color: #5b3cc4; font-weight: bold; }
+
+.file {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #cfc4f4;
+  border-radius: 10px;
+  background: #faf8ff;
+  cursor: pointer;
+}
+
+.box a {
+  display: block;
+  margin: 6px 0;
+  color: #5b3cc4;
+}
+
+.tool-card {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  background: #fff6db;
+  font-size: 14px;
+}
+
+.tool-card.done { background: #e7f6ee; }
+.tool-card small { color: #6e6888; flex: 1; }
+
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: white;
+  width: 80%;
+  max-height: 85vh;
+  overflow-y: auto;
+  border-radius: 14px;
+}
+
+.modal-top {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd6f5;
+  position: sticky;
+  top: 0;
+  background: white;
+}
+
+.modal-top b { flex: 1; }
+.markdown { padding: 0 24px 24px; line-height: 1.6; }
